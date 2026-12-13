@@ -1,6 +1,10 @@
 # Watchglass for Homebrew
 
-[Watchglass](https://watchglass.cloudzzy.co.uk/) is a macOS firewall and Git secret scanner. See where apps connect and catch a staged `.env` before it goes into a commit. Both features are free and require no account.
+[Watchglass](https://watchglass.cloudzzy.co.uk/) shows which apps connect in the background and lets you block known trackers across macOS without decrypting HTTPS.
+
+For coding sessions, keep API keys in Keychain, sandbox a command and review its file changes. The [Phantom Secret Proxy](https://watchglass.cloudzzy.co.uk/guides/protect-api-keys-ai-coding-agents/) gives compatible tools a temporary token. Watchglass adds the real credential when forwarding a request to the configured API host. Treat the token as sensitive while the proxy runs.
+
+Tracker blocking and Git checks are free. The proxy and selective file recovery are available in [Pro and Team](https://watchglass.cloudzzy.co.uk/#pricing).
 
 ## Install on Apple Silicon
 
