@@ -7,6 +7,11 @@ cask "watchglass" do
   desc "Firewall, global Git secret guard, and Keychain vault for developers"
   homepage "https://watchglass.cloudzzy.co.uk/"
 
+  livecheck do
+    url :homepage
+    regex(/href=["'].*?Watchglass[._-]v?(\d+(?:\.\d+)+)[._-]arm64\.dmg["']/i)
+  end
+
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
