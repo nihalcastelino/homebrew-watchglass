@@ -1,5 +1,7 @@
 # Watchglass for Homebrew
 
+[![Find Watchglass on Product Hunt](https://watchglass.cloudzzy.co.uk/assets/product-hunt-v1.svg)](https://www.producthunt.com/products/watchglass?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-watchglass)
+
 [Watchglass](https://watchglass.cloudzzy.co.uk/) shows which apps connect in the background and lets you block known trackers across macOS without decrypting HTTPS.
 
 For coding sessions, keep API keys in Keychain, sandbox a command and review its file changes. The [Phantom Secret Proxy](https://watchglass.cloudzzy.co.uk/guides/protect-api-keys-ai-coding-agents/) gives compatible tools a temporary token. Watchglass adds the real credential when forwarding a request to the configured API host. Treat the token as sensitive while the proxy runs.
