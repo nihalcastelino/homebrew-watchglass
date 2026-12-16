@@ -1,6 +1,6 @@
 cask "watchglass" do
-  version "1.2.4"
-  sha256 "b871d30c8aca8a89c681b4f72ad0cd83b922878fd44b7e63f6236412d9e993c4"
+  version "1.3.0"
+  sha256 "d614d0bf423928fc85fd507beb9371eb75a42cefad137c1673f8bafb81cc9f37"
 
   url "https://watchglass.cloudzzy.co.uk/Watchglass-#{version}-arm64.dmg"
   name "Watchglass"
